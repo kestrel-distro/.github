@@ -151,6 +151,9 @@ Known rough edges are tracked in the payload's
 
 ## Contributing and security
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md) and
-[SECURITY.md](SECURITY.md). Maintainer documentation lives in
+See
+[CONTRIBUTING.md](https://github.com/kestrel-distro/.github/blob/main/CONTRIBUTING.md),
+[SUPPORT.md](https://github.com/kestrel-distro/.github/blob/main/SUPPORT.md) and
+[SECURITY.md](https://github.com/kestrel-distro/.github/blob/main/SECURITY.md).
+Maintainer documentation lives in
 [`kestrel-distro/docs`](https://github.com/kestrel-distro/docs).
